@@ -1,0 +1,5886 @@
+{
+  "project": "StrataForge",
+  "version": "1.0.0",
+  "license": "Apache-2.0",
+  "description": "Stratified, safety-bounded AI-assisted development Skills / 分层可控的 AI 辅助开发技能集",
+  "categories": [
+    "frontend",
+    "backend",
+    "fullstack"
+  ],
+  "languages": {
+    "frontend": [
+      "typescript",
+      "javascript",
+      "css"
+    ],
+    "backend": [
+      "java",
+      "go",
+      "python",
+      "rust",
+      "csharp"
+    ],
+    "fullstack": [
+      "typescript",
+      "python",
+      "java"
+    ]
+  },
+  "processes": [
+    "requirements-analysis",
+    "architecture-design",
+    "implementation",
+    "code-review",
+    "testing",
+    "debugging",
+    "refactoring",
+    "security",
+    "delivery-ops"
+  ],
+  "skill_count": 99,
+  "file_count": 198,
+  "safety": {
+    "level": "bounded",
+    "human_gate": "required",
+    "forbidden": [
+      "secrets",
+      "destructive-commands",
+      "privilege-escalation",
+      "instruction-override",
+      "autonomous-merge-or-deploy"
+    ]
+  },
+  "skills": [
+    {
+      "id": "frontend-typescript-requirements-analysis",
+      "category": "frontend",
+      "language": "typescript",
+      "process": "requirements-analysis",
+      "path": "skills/frontend/typescript/requirements-analysis/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-02",
+        "PP-14",
+        "PP-16",
+        "PP-15"
+      ],
+      "maxims": [
+        "M-19",
+        "M-20",
+        "M-12"
+      ],
+      "sources": [
+        "S02",
+        "S03",
+        "S07",
+        "S10",
+        "S12",
+        "S15",
+        "S17",
+        "S19",
+        "S24",
+        "S28"
+      ],
+      "tags": [
+        "frontend",
+        "ui",
+        "browser",
+        "a11y",
+        "client",
+        "typescript",
+        "requirements",
+        "specification"
+      ],
+      "verify_commands": [
+        "tsc --noEmit",
+        "eslint .",
+        "vitest run",
+        "npm ci"
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "frontend-typescript-architecture-design",
+      "category": "frontend",
+      "language": "typescript",
+      "process": "architecture-design",
+      "path": "skills/frontend/typescript/architecture-design/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-02",
+        "PP-03",
+        "PP-09",
+        "PP-15"
+      ],
+      "maxims": [
+        "M-19",
+        "M-21",
+        "M-14"
+      ],
+      "sources": [
+        "S03",
+        "S05",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S17",
+        "S20",
+        "S21",
+        "S25"
+      ],
+      "tags": [
+        "frontend",
+        "ui",
+        "browser",
+        "a11y",
+        "client",
+        "typescript",
+        "architecture",
+        "adr"
+      ],
+      "verify_commands": [
+        "tsc --noEmit",
+        "eslint .",
+        "vitest run",
+        "npm ci"
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "frontend-typescript-implementation",
+      "category": "frontend",
+      "language": "typescript",
+      "process": "implementation",
+      "path": "skills/frontend/typescript/implementation/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-01",
+        "PP-03",
+        "PP-11",
+        "PP-13",
+        "PP-16"
+      ],
+      "maxims": [
+        "M-01",
+        "M-03",
+        "M-04",
+        "M-13",
+        "M-17"
+      ],
+      "sources": [
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S08",
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S20",
+        "S24",
+        "S25",
+        "S26"
+      ],
+      "tags": [
+        "frontend",
+        "ui",
+        "browser",
+        "a11y",
+        "client",
+        "typescript",
+        "implementation",
+        "diff"
+      ],
+      "verify_commands": [
+        "tsc --noEmit",
+        "eslint .",
+        "vitest run",
+        "npm ci"
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "frontend-typescript-code-review",
+      "category": "frontend",
+      "language": "typescript",
+      "process": "code-review",
+      "path": "skills/frontend/typescript/code-review/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-03",
+        "PP-05",
+        "PP-06",
+        "PP-11",
+        "PP-14"
+      ],
+      "maxims": [
+        "M-02",
+        "M-08",
+        "M-20",
+        "M-22"
+      ],
+      "sources": [
+        "S01",
+        "S02",
+        "S07",
+        "S08",
+        "S14",
+        "S19",
+        "S20",
+        "S21",
+        "S25",
+        "S27",
+        "S28"
+      ],
+      "tags": [
+        "frontend",
+        "ui",
+        "browser",
+        "a11y",
+        "client",
+        "typescript",
+        "review",
+        "verification"
+      ],
+      "verify_commands": [
+        "tsc --noEmit",
+        "eslint .",
+        "vitest run",
+        "npm ci"
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "frontend-typescript-testing",
+      "category": "frontend",
+      "language": "typescript",
+      "process": "testing",
+      "path": "skills/frontend/typescript/testing/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-04",
+        "PP-09",
+        "PP-10",
+        "PP-12"
+      ],
+      "maxims": [
+        "M-06",
+        "M-07",
+        "M-08",
+        "M-01"
+      ],
+      "sources": [
+        "S01",
+        "S02",
+        "S04",
+        "S05",
+        "S08",
+        "S09",
+        "S11",
+        "S15",
+        "S16",
+        "S19",
+        "S20",
+        "S21",
+        "S24"
+      ],
+      "tags": [
+        "frontend",
+        "ui",
+        "browser",
+        "a11y",
+        "client",
+        "typescript",
+        "testing",
+        "contract-test"
+      ],
+      "verify_commands": [
+        "tsc --noEmit",
+        "eslint .",
+        "vitest run",
+        "npm ci"
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "frontend-typescript-debugging",
+      "category": "frontend",
+      "language": "typescript",
+      "process": "debugging",
+      "path": "skills/frontend/typescript/debugging/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-12",
+        "PP-05",
+        "PP-13",
+        "PP-16"
+      ],
+      "maxims": [
+        "M-03",
+        "M-20",
+        "M-22",
+        "M-12"
+      ],
+      "sources": [
+        "S01",
+        "S02",
+        "S07",
+        "S08",
+        "S10",
+        "S11",
+        "S12",
+        "S19",
+        "S24",
+        "S26",
+        "S28"
+      ],
+      "tags": [
+        "frontend",
+        "ui",
+        "browser",
+        "a11y",
+        "client",
+        "typescript",
+        "debugging",
+        "root-cause"
+      ],
+      "verify_commands": [
+        "tsc --noEmit",
+        "eslint .",
+        "vitest run",
+        "npm ci"
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "frontend-typescript-refactoring",
+      "category": "frontend",
+      "language": "typescript",
+      "process": "refactoring",
+      "path": "skills/frontend/typescript/refactoring/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-03",
+        "PP-13",
+        "PP-16",
+        "PP-11"
+      ],
+      "maxims": [
+        "M-02",
+        "M-13",
+        "M-14",
+        "M-21"
+      ],
+      "sources": [
+        "S07",
+        "S12",
+        "S13",
+        "S14",
+        "S20",
+        "S24",
+        "S25",
+        "S26"
+      ],
+      "tags": [
+        "frontend",
+        "ui",
+        "browser",
+        "a11y",
+        "client",
+        "typescript",
+        "refactoring",
+        "behavior-preserving"
+      ],
+      "verify_commands": [
+        "tsc --noEmit",
+        "eslint .",
+        "vitest run",
+        "npm ci"
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "frontend-typescript-security",
+      "category": "frontend",
+      "language": "typescript",
+      "process": "security",
+      "path": "skills/frontend/typescript/security/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-01",
+        "PP-06",
+        "PP-07",
+        "PP-08",
+        "PP-11",
+        "PP-16"
+      ],
+      "maxims": [
+        "M-01",
+        "M-04",
+        "M-05",
+        "M-09",
+        "M-10",
+        "M-11"
+      ],
+      "sources": [
+        "S04",
+        "S05",
+        "S06",
+        "S08",
+        "S12",
+        "S14",
+        "S17",
+        "S20",
+        "S21",
+        "S22",
+        "S23",
+        "S24",
+        "S27"
+      ],
+      "tags": [
+        "frontend",
+        "ui",
+        "browser",
+        "a11y",
+        "client",
+        "typescript",
+        "security",
+        "supply-chain"
+      ],
+      "verify_commands": [
+        "tsc --noEmit",
+        "eslint .",
+        "vitest run",
+        "npm ci"
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "frontend-typescript-delivery-ops",
+      "category": "frontend",
+      "language": "typescript",
+      "process": "delivery-ops",
+      "path": "skills/frontend/typescript/delivery-ops/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-09",
+        "PP-13",
+        "PP-14",
+        "PP-06",
+        "PP-10"
+      ],
+      "maxims": [
+        "M-05",
+        "M-15",
+        "M-16",
+        "M-17",
+        "M-01"
+      ],
+      "sources": [
+        "S04",
+        "S05",
+        "S07",
+        "S08",
+        "S20",
+        "S21",
+        "S24",
+        "S26",
+        "S27",
+        "S28"
+      ],
+      "tags": [
+        "frontend",
+        "ui",
+        "browser",
+        "a11y",
+        "client",
+        "typescript",
+        "ci-cd",
+        "observability",
+        "provenance"
+      ],
+      "verify_commands": [
+        "tsc --noEmit",
+        "eslint .",
+        "vitest run",
+        "npm ci"
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "frontend-javascript-requirements-analysis",
+      "category": "frontend",
+      "language": "javascript",
+      "process": "requirements-analysis",
+      "path": "skills/frontend/javascript/requirements-analysis/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-02",
+        "PP-14",
+        "PP-16",
+        "PP-15"
+      ],
+      "maxims": [
+        "M-19",
+        "M-20",
+        "M-12"
+      ],
+      "sources": [
+        "S02",
+        "S03",
+        "S07",
+        "S10",
+        "S12",
+        "S15",
+        "S17",
+        "S19",
+        "S24",
+        "S28"
+      ],
+      "tags": [
+        "frontend",
+        "ui",
+        "browser",
+        "a11y",
+        "client",
+        "javascript",
+        "requirements",
+        "specification"
+      ],
+      "verify_commands": [
+        "node --check src/index.js",
+        "eslint .",
+        "npm test",
+        "npm ci"
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "frontend-javascript-architecture-design",
+      "category": "frontend",
+      "language": "javascript",
+      "process": "architecture-design",
+      "path": "skills/frontend/javascript/architecture-design/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-02",
+        "PP-03",
+        "PP-09",
+        "PP-15"
+      ],
+      "maxims": [
+        "M-19",
+        "M-21",
+        "M-14"
+      ],
+      "sources": [
+        "S03",
+        "S05",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S17",
+        "S20",
+        "S21",
+        "S25"
+      ],
+      "tags": [
+        "frontend",
+        "ui",
+        "browser",
+        "a11y",
+        "client",
+        "javascript",
+        "architecture",
+        "adr"
+      ],
+      "verify_commands": [
+        "node --check src/index.js",
+        "eslint .",
+        "npm test",
+        "npm ci"
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "frontend-javascript-implementation",
+      "category": "frontend",
+      "language": "javascript",
+      "process": "implementation",
+      "path": "skills/frontend/javascript/implementation/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-01",
+        "PP-03",
+        "PP-11",
+        "PP-13",
+        "PP-16"
+      ],
+      "maxims": [
+        "M-01",
+        "M-03",
+        "M-04",
+        "M-13",
+        "M-17"
+      ],
+      "sources": [
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S08",
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S20",
+        "S24",
+        "S25",
+        "S26"
+      ],
+      "tags": [
+        "frontend",
+        "ui",
+        "browser",
+        "a11y",
+        "client",
+        "javascript",
+        "implementation",
+        "diff"
+      ],
+      "verify_commands": [
+        "node --check src/index.js",
+        "eslint .",
+        "npm test",
+        "npm ci"
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "frontend-javascript-code-review",
+      "category": "frontend",
+      "language": "javascript",
+      "process": "code-review",
+      "path": "skills/frontend/javascript/code-review/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-03",
+        "PP-05",
+        "PP-06",
+        "PP-11",
+        "PP-14"
+      ],
+      "maxims": [
+        "M-02",
+        "M-08",
+        "M-20",
+        "M-22"
+      ],
+      "sources": [
+        "S01",
+        "S02",
+        "S07",
+        "S08",
+        "S14",
+        "S19",
+        "S20",
+        "S21",
+        "S25",
+        "S27",
+        "S28"
+      ],
+      "tags": [
+        "frontend",
+        "ui",
+        "browser",
+        "a11y",
+        "client",
+        "javascript",
+        "review",
+        "verification"
+      ],
+      "verify_commands": [
+        "node --check src/index.js",
+        "eslint .",
+        "npm test",
+        "npm ci"
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "frontend-javascript-testing",
+      "category": "frontend",
+      "language": "javascript",
+      "process": "testing",
+      "path": "skills/frontend/javascript/testing/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-04",
+        "PP-09",
+        "PP-10",
+        "PP-12"
+      ],
+      "maxims": [
+        "M-06",
+        "M-07",
+        "M-08",
+        "M-01"
+      ],
+      "sources": [
+        "S01",
+        "S02",
+        "S04",
+        "S05",
+        "S08",
+        "S09",
+        "S11",
+        "S15",
+        "S16",
+        "S19",
+        "S20",
+        "S21",
+        "S24"
+      ],
+      "tags": [
+        "frontend",
+        "ui",
+        "browser",
+        "a11y",
+        "client",
+        "javascript",
+        "testing",
+        "contract-test"
+      ],
+      "verify_commands": [
+        "node --check src/index.js",
+        "eslint .",
+        "npm test",
+        "npm ci"
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "frontend-javascript-debugging",
+      "category": "frontend",
+      "language": "javascript",
+      "process": "debugging",
+      "path": "skills/frontend/javascript/debugging/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-12",
+        "PP-05",
+        "PP-13",
+        "PP-16"
+      ],
+      "maxims": [
+        "M-03",
+        "M-20",
+        "M-22",
+        "M-12"
+      ],
+      "sources": [
+        "S01",
+        "S02",
+        "S07",
+        "S08",
+        "S10",
+        "S11",
+        "S12",
+        "S19",
+        "S24",
+        "S26",
+        "S28"
+      ],
+      "tags": [
+        "frontend",
+        "ui",
+        "browser",
+        "a11y",
+        "client",
+        "javascript",
+        "debugging",
+        "root-cause"
+      ],
+      "verify_commands": [
+        "node --check src/index.js",
+        "eslint .",
+        "npm test",
+        "npm ci"
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "frontend-javascript-refactoring",
+      "category": "frontend",
+      "language": "javascript",
+      "process": "refactoring",
+      "path": "skills/frontend/javascript/refactoring/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-03",
+        "PP-13",
+        "PP-16",
+        "PP-11"
+      ],
+      "maxims": [
+        "M-02",
+        "M-13",
+        "M-14",
+        "M-21"
+      ],
+      "sources": [
+        "S07",
+        "S12",
+        "S13",
+        "S14",
+        "S20",
+        "S24",
+        "S25",
+        "S26"
+      ],
+      "tags": [
+        "frontend",
+        "ui",
+        "browser",
+        "a11y",
+        "client",
+        "javascript",
+        "refactoring",
+        "behavior-preserving"
+      ],
+      "verify_commands": [
+        "node --check src/index.js",
+        "eslint .",
+        "npm test",
+        "npm ci"
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "frontend-javascript-security",
+      "category": "frontend",
+      "language": "javascript",
+      "process": "security",
+      "path": "skills/frontend/javascript/security/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-01",
+        "PP-06",
+        "PP-07",
+        "PP-08",
+        "PP-11",
+        "PP-16"
+      ],
+      "maxims": [
+        "M-01",
+        "M-04",
+        "M-05",
+        "M-09",
+        "M-10",
+        "M-11"
+      ],
+      "sources": [
+        "S04",
+        "S05",
+        "S06",
+        "S08",
+        "S12",
+        "S14",
+        "S17",
+        "S20",
+        "S21",
+        "S22",
+        "S23",
+        "S24",
+        "S27"
+      ],
+      "tags": [
+        "frontend",
+        "ui",
+        "browser",
+        "a11y",
+        "client",
+        "javascript",
+        "security",
+        "supply-chain"
+      ],
+      "verify_commands": [
+        "node --check src/index.js",
+        "eslint .",
+        "npm test",
+        "npm ci"
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "frontend-javascript-delivery-ops",
+      "category": "frontend",
+      "language": "javascript",
+      "process": "delivery-ops",
+      "path": "skills/frontend/javascript/delivery-ops/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-09",
+        "PP-13",
+        "PP-14",
+        "PP-06",
+        "PP-10"
+      ],
+      "maxims": [
+        "M-05",
+        "M-15",
+        "M-16",
+        "M-17",
+        "M-01"
+      ],
+      "sources": [
+        "S04",
+        "S05",
+        "S07",
+        "S08",
+        "S20",
+        "S21",
+        "S24",
+        "S26",
+        "S27",
+        "S28"
+      ],
+      "tags": [
+        "frontend",
+        "ui",
+        "browser",
+        "a11y",
+        "client",
+        "javascript",
+        "ci-cd",
+        "observability",
+        "provenance"
+      ],
+      "verify_commands": [
+        "node --check src/index.js",
+        "eslint .",
+        "npm test",
+        "npm ci"
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "frontend-css-requirements-analysis",
+      "category": "frontend",
+      "language": "css",
+      "process": "requirements-analysis",
+      "path": "skills/frontend/css/requirements-analysis/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-02",
+        "PP-14",
+        "PP-16",
+        "PP-15"
+      ],
+      "maxims": [
+        "M-19",
+        "M-20",
+        "M-12"
+      ],
+      "sources": [
+        "S02",
+        "S03",
+        "S07",
+        "S10",
+        "S12",
+        "S15",
+        "S17",
+        "S19",
+        "S24",
+        "S28"
+      ],
+      "tags": [
+        "frontend",
+        "ui",
+        "browser",
+        "a11y",
+        "client",
+        "css",
+        "requirements",
+        "specification"
+      ],
+      "verify_commands": [
+        "stylelint \"**/*.css\"",
+        "npx axe --help",
+        "npm run build",
+        "npm ci"
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "frontend-css-architecture-design",
+      "category": "frontend",
+      "language": "css",
+      "process": "architecture-design",
+      "path": "skills/frontend/css/architecture-design/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-02",
+        "PP-03",
+        "PP-09",
+        "PP-15"
+      ],
+      "maxims": [
+        "M-19",
+        "M-21",
+        "M-14"
+      ],
+      "sources": [
+        "S03",
+        "S05",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S17",
+        "S20",
+        "S21",
+        "S25"
+      ],
+      "tags": [
+        "frontend",
+        "ui",
+        "browser",
+        "a11y",
+        "client",
+        "css",
+        "architecture",
+        "adr"
+      ],
+      "verify_commands": [
+        "stylelint \"**/*.css\"",
+        "npx axe --help",
+        "npm run build",
+        "npm ci"
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "frontend-css-implementation",
+      "category": "frontend",
+      "language": "css",
+      "process": "implementation",
+      "path": "skills/frontend/css/implementation/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-01",
+        "PP-03",
+        "PP-11",
+        "PP-13",
+        "PP-16"
+      ],
+      "maxims": [
+        "M-01",
+        "M-03",
+        "M-04",
+        "M-13",
+        "M-17"
+      ],
+      "sources": [
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S08",
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S20",
+        "S24",
+        "S25",
+        "S26"
+      ],
+      "tags": [
+        "frontend",
+        "ui",
+        "browser",
+        "a11y",
+        "client",
+        "css",
+        "implementation",
+        "diff"
+      ],
+      "verify_commands": [
+        "stylelint \"**/*.css\"",
+        "npx axe --help",
+        "npm run build",
+        "npm ci"
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "frontend-css-code-review",
+      "category": "frontend",
+      "language": "css",
+      "process": "code-review",
+      "path": "skills/frontend/css/code-review/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-03",
+        "PP-05",
+        "PP-06",
+        "PP-11",
+        "PP-14"
+      ],
+      "maxims": [
+        "M-02",
+        "M-08",
+        "M-20",
+        "M-22"
+      ],
+      "sources": [
+        "S01",
+        "S02",
+        "S07",
+        "S08",
+        "S14",
+        "S19",
+        "S20",
+        "S21",
+        "S25",
+        "S27",
+        "S28"
+      ],
+      "tags": [
+        "frontend",
+        "ui",
+        "browser",
+        "a11y",
+        "client",
+        "css",
+        "review",
+        "verification"
+      ],
+      "verify_commands": [
+        "stylelint \"**/*.css\"",
+        "npx axe --help",
+        "npm run build",
+        "npm ci"
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "frontend-css-testing",
+      "category": "frontend",
+      "language": "css",
+      "process": "testing",
+      "path": "skills/frontend/css/testing/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-04",
+        "PP-09",
+        "PP-10",
+        "PP-12"
+      ],
+      "maxims": [
+        "M-06",
+        "M-07",
+        "M-08",
+        "M-01"
+      ],
+      "sources": [
+        "S01",
+        "S02",
+        "S04",
+        "S05",
+        "S08",
+        "S09",
+        "S11",
+        "S15",
+        "S16",
+        "S19",
+        "S20",
+        "S21",
+        "S24"
+      ],
+      "tags": [
+        "frontend",
+        "ui",
+        "browser",
+        "a11y",
+        "client",
+        "css",
+        "testing",
+        "contract-test"
+      ],
+      "verify_commands": [
+        "stylelint \"**/*.css\"",
+        "npx axe --help",
+        "npm run build",
+        "npm ci"
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "frontend-css-debugging",
+      "category": "frontend",
+      "language": "css",
+      "process": "debugging",
+      "path": "skills/frontend/css/debugging/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-12",
+        "PP-05",
+        "PP-13",
+        "PP-16"
+      ],
+      "maxims": [
+        "M-03",
+        "M-20",
+        "M-22",
+        "M-12"
+      ],
+      "sources": [
+        "S01",
+        "S02",
+        "S07",
+        "S08",
+        "S10",
+        "S11",
+        "S12",
+        "S19",
+        "S24",
+        "S26",
+        "S28"
+      ],
+      "tags": [
+        "frontend",
+        "ui",
+        "browser",
+        "a11y",
+        "client",
+        "css",
+        "debugging",
+        "root-cause"
+      ],
+      "verify_commands": [
+        "stylelint \"**/*.css\"",
+        "npx axe --help",
+        "npm run build",
+        "npm ci"
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "frontend-css-refactoring",
+      "category": "frontend",
+      "language": "css",
+      "process": "refactoring",
+      "path": "skills/frontend/css/refactoring/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-03",
+        "PP-13",
+        "PP-16",
+        "PP-11"
+      ],
+      "maxims": [
+        "M-02",
+        "M-13",
+        "M-14",
+        "M-21"
+      ],
+      "sources": [
+        "S07",
+        "S12",
+        "S13",
+        "S14",
+        "S20",
+        "S24",
+        "S25",
+        "S26"
+      ],
+      "tags": [
+        "frontend",
+        "ui",
+        "browser",
+        "a11y",
+        "client",
+        "css",
+        "refactoring",
+        "behavior-preserving"
+      ],
+      "verify_commands": [
+        "stylelint \"**/*.css\"",
+        "npx axe --help",
+        "npm run build",
+        "npm ci"
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "frontend-css-security",
+      "category": "frontend",
+      "language": "css",
+      "process": "security",
+      "path": "skills/frontend/css/security/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-01",
+        "PP-06",
+        "PP-07",
+        "PP-08",
+        "PP-11",
+        "PP-16"
+      ],
+      "maxims": [
+        "M-01",
+        "M-04",
+        "M-05",
+        "M-09",
+        "M-10",
+        "M-11"
+      ],
+      "sources": [
+        "S04",
+        "S05",
+        "S06",
+        "S08",
+        "S12",
+        "S14",
+        "S17",
+        "S20",
+        "S21",
+        "S22",
+        "S23",
+        "S24",
+        "S27"
+      ],
+      "tags": [
+        "frontend",
+        "ui",
+        "browser",
+        "a11y",
+        "client",
+        "css",
+        "security",
+        "supply-chain"
+      ],
+      "verify_commands": [
+        "stylelint \"**/*.css\"",
+        "npx axe --help",
+        "npm run build",
+        "npm ci"
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "frontend-css-delivery-ops",
+      "category": "frontend",
+      "language": "css",
+      "process": "delivery-ops",
+      "path": "skills/frontend/css/delivery-ops/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-09",
+        "PP-13",
+        "PP-14",
+        "PP-06",
+        "PP-10"
+      ],
+      "maxims": [
+        "M-05",
+        "M-15",
+        "M-16",
+        "M-17",
+        "M-01"
+      ],
+      "sources": [
+        "S04",
+        "S05",
+        "S07",
+        "S08",
+        "S20",
+        "S21",
+        "S24",
+        "S26",
+        "S27",
+        "S28"
+      ],
+      "tags": [
+        "frontend",
+        "ui",
+        "browser",
+        "a11y",
+        "client",
+        "css",
+        "ci-cd",
+        "observability",
+        "provenance"
+      ],
+      "verify_commands": [
+        "stylelint \"**/*.css\"",
+        "npx axe --help",
+        "npm run build",
+        "npm ci"
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "backend-java-requirements-analysis",
+      "category": "backend",
+      "language": "java",
+      "process": "requirements-analysis",
+      "path": "skills/backend/java/requirements-analysis/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-02",
+        "PP-14",
+        "PP-16",
+        "PP-15"
+      ],
+      "maxims": [
+        "M-19",
+        "M-20",
+        "M-12"
+      ],
+      "sources": [
+        "S02",
+        "S03",
+        "S07",
+        "S10",
+        "S12",
+        "S15",
+        "S17",
+        "S19",
+        "S24",
+        "S28"
+      ],
+      "tags": [
+        "backend",
+        "server",
+        "data-integrity",
+        "concurrency",
+        "api",
+        "java",
+        "requirements",
+        "specification"
+      ],
+      "verify_commands": [
+        "mvn -q -DskipTests compile",
+        "mvn -q test",
+        "mvn -q dependency:tree",
+        "./gradlew test --offline"
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "backend-java-architecture-design",
+      "category": "backend",
+      "language": "java",
+      "process": "architecture-design",
+      "path": "skills/backend/java/architecture-design/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-02",
+        "PP-03",
+        "PP-09",
+        "PP-15"
+      ],
+      "maxims": [
+        "M-19",
+        "M-21",
+        "M-14"
+      ],
+      "sources": [
+        "S03",
+        "S05",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S17",
+        "S20",
+        "S21",
+        "S25"
+      ],
+      "tags": [
+        "backend",
+        "server",
+        "data-integrity",
+        "concurrency",
+        "api",
+        "java",
+        "architecture",
+        "adr"
+      ],
+      "verify_commands": [
+        "mvn -q -DskipTests compile",
+        "mvn -q test",
+        "mvn -q dependency:tree",
+        "./gradlew test --offline"
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "backend-java-implementation",
+      "category": "backend",
+      "language": "java",
+      "process": "implementation",
+      "path": "skills/backend/java/implementation/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-01",
+        "PP-03",
+        "PP-11",
+        "PP-13",
+        "PP-16"
+      ],
+      "maxims": [
+        "M-01",
+        "M-03",
+        "M-04",
+        "M-13",
+        "M-17"
+      ],
+      "sources": [
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S08",
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S20",
+        "S24",
+        "S25",
+        "S26"
+      ],
+      "tags": [
+        "backend",
+        "server",
+        "data-integrity",
+        "concurrency",
+        "api",
+        "java",
+        "implementation",
+        "diff"
+      ],
+      "verify_commands": [
+        "mvn -q -DskipTests compile",
+        "mvn -q test",
+        "mvn -q dependency:tree",
+        "./gradlew test --offline"
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "backend-java-code-review",
+      "category": "backend",
+      "language": "java",
+      "process": "code-review",
+      "path": "skills/backend/java/code-review/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-03",
+        "PP-05",
+        "PP-06",
+        "PP-11",
+        "PP-14"
+      ],
+      "maxims": [
+        "M-02",
+        "M-08",
+        "M-20",
+        "M-22"
+      ],
+      "sources": [
+        "S01",
+        "S02",
+        "S07",
+        "S08",
+        "S14",
+        "S19",
+        "S20",
+        "S21",
+        "S25",
+        "S27",
+        "S28"
+      ],
+      "tags": [
+        "backend",
+        "server",
+        "data-integrity",
+        "concurrency",
+        "api",
+        "java",
+        "review",
+        "verification"
+      ],
+      "verify_commands": [
+        "mvn -q -DskipTests compile",
+        "mvn -q test",
+        "mvn -q dependency:tree",
+        "./gradlew test --offline"
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "backend-java-testing",
+      "category": "backend",
+      "language": "java",
+      "process": "testing",
+      "path": "skills/backend/java/testing/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-04",
+        "PP-09",
+        "PP-10",
+        "PP-12"
+      ],
+      "maxims": [
+        "M-06",
+        "M-07",
+        "M-08",
+        "M-01"
+      ],
+      "sources": [
+        "S01",
+        "S02",
+        "S04",
+        "S05",
+        "S08",
+        "S09",
+        "S11",
+        "S15",
+        "S16",
+        "S19",
+        "S20",
+        "S21",
+        "S24"
+      ],
+      "tags": [
+        "backend",
+        "server",
+        "data-integrity",
+        "concurrency",
+        "api",
+        "java",
+        "testing",
+        "contract-test"
+      ],
+      "verify_commands": [
+        "mvn -q -DskipTests compile",
+        "mvn -q test",
+        "mvn -q dependency:tree",
+        "./gradlew test --offline"
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "backend-java-debugging",
+      "category": "backend",
+      "language": "java",
+      "process": "debugging",
+      "path": "skills/backend/java/debugging/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-12",
+        "PP-05",
+        "PP-13",
+        "PP-16"
+      ],
+      "maxims": [
+        "M-03",
+        "M-20",
+        "M-22",
+        "M-12"
+      ],
+      "sources": [
+        "S01",
+        "S02",
+        "S07",
+        "S08",
+        "S10",
+        "S11",
+        "S12",
+        "S19",
+        "S24",
+        "S26",
+        "S28"
+      ],
+      "tags": [
+        "backend",
+        "server",
+        "data-integrity",
+        "concurrency",
+        "api",
+        "java",
+        "debugging",
+        "root-cause"
+      ],
+      "verify_commands": [
+        "mvn -q -DskipTests compile",
+        "mvn -q test",
+        "mvn -q dependency:tree",
+        "./gradlew test --offline"
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "backend-java-refactoring",
+      "category": "backend",
+      "language": "java",
+      "process": "refactoring",
+      "path": "skills/backend/java/refactoring/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-03",
+        "PP-13",
+        "PP-16",
+        "PP-11"
+      ],
+      "maxims": [
+        "M-02",
+        "M-13",
+        "M-14",
+        "M-21"
+      ],
+      "sources": [
+        "S07",
+        "S12",
+        "S13",
+        "S14",
+        "S20",
+        "S24",
+        "S25",
+        "S26"
+      ],
+      "tags": [
+        "backend",
+        "server",
+        "data-integrity",
+        "concurrency",
+        "api",
+        "java",
+        "refactoring",
+        "behavior-preserving"
+      ],
+      "verify_commands": [
+        "mvn -q -DskipTests compile",
+        "mvn -q test",
+        "mvn -q dependency:tree",
+        "./gradlew test --offline"
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "backend-java-security",
+      "category": "backend",
+      "language": "java",
+      "process": "security",
+      "path": "skills/backend/java/security/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-01",
+        "PP-06",
+        "PP-07",
+        "PP-08",
+        "PP-11",
+        "PP-16"
+      ],
+      "maxims": [
+        "M-01",
+        "M-04",
+        "M-05",
+        "M-09",
+        "M-10",
+        "M-11"
+      ],
+      "sources": [
+        "S04",
+        "S05",
+        "S06",
+        "S08",
+        "S12",
+        "S14",
+        "S17",
+        "S20",
+        "S21",
+        "S22",
+        "S23",
+        "S24",
+        "S27"
+      ],
+      "tags": [
+        "backend",
+        "server",
+        "data-integrity",
+        "concurrency",
+        "api",
+        "java",
+        "security",
+        "supply-chain"
+      ],
+      "verify_commands": [
+        "mvn -q -DskipTests compile",
+        "mvn -q test",
+        "mvn -q dependency:tree",
+        "./gradlew test --offline"
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "backend-java-delivery-ops",
+      "category": "backend",
+      "language": "java",
+      "process": "delivery-ops",
+      "path": "skills/backend/java/delivery-ops/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-09",
+        "PP-13",
+        "PP-14",
+        "PP-06",
+        "PP-10"
+      ],
+      "maxims": [
+        "M-05",
+        "M-15",
+        "M-16",
+        "M-17",
+        "M-01"
+      ],
+      "sources": [
+        "S04",
+        "S05",
+        "S07",
+        "S08",
+        "S20",
+        "S21",
+        "S24",
+        "S26",
+        "S27",
+        "S28"
+      ],
+      "tags": [
+        "backend",
+        "server",
+        "data-integrity",
+        "concurrency",
+        "api",
+        "java",
+        "ci-cd",
+        "observability",
+        "provenance"
+      ],
+      "verify_commands": [
+        "mvn -q -DskipTests compile",
+        "mvn -q test",
+        "mvn -q dependency:tree",
+        "./gradlew test --offline"
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "backend-go-requirements-analysis",
+      "category": "backend",
+      "language": "go",
+      "process": "requirements-analysis",
+      "path": "skills/backend/go/requirements-analysis/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-02",
+        "PP-14",
+        "PP-16",
+        "PP-15"
+      ],
+      "maxims": [
+        "M-19",
+        "M-20",
+        "M-12"
+      ],
+      "sources": [
+        "S02",
+        "S03",
+        "S07",
+        "S10",
+        "S12",
+        "S15",
+        "S17",
+        "S19",
+        "S24",
+        "S28"
+      ],
+      "tags": [
+        "backend",
+        "server",
+        "data-integrity",
+        "concurrency",
+        "api",
+        "go",
+        "requirements",
+        "specification"
+      ],
+      "verify_commands": [
+        "gofmt -l .",
+        "go vet ./...",
+        "go test ./...",
+        "go build ./..."
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "backend-go-architecture-design",
+      "category": "backend",
+      "language": "go",
+      "process": "architecture-design",
+      "path": "skills/backend/go/architecture-design/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-02",
+        "PP-03",
+        "PP-09",
+        "PP-15"
+      ],
+      "maxims": [
+        "M-19",
+        "M-21",
+        "M-14"
+      ],
+      "sources": [
+        "S03",
+        "S05",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S17",
+        "S20",
+        "S21",
+        "S25"
+      ],
+      "tags": [
+        "backend",
+        "server",
+        "data-integrity",
+        "concurrency",
+        "api",
+        "go",
+        "architecture",
+        "adr"
+      ],
+      "verify_commands": [
+        "gofmt -l .",
+        "go vet ./...",
+        "go test ./...",
+        "go build ./..."
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "backend-go-implementation",
+      "category": "backend",
+      "language": "go",
+      "process": "implementation",
+      "path": "skills/backend/go/implementation/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-01",
+        "PP-03",
+        "PP-11",
+        "PP-13",
+        "PP-16"
+      ],
+      "maxims": [
+        "M-01",
+        "M-03",
+        "M-04",
+        "M-13",
+        "M-17"
+      ],
+      "sources": [
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S08",
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S20",
+        "S24",
+        "S25",
+        "S26"
+      ],
+      "tags": [
+        "backend",
+        "server",
+        "data-integrity",
+        "concurrency",
+        "api",
+        "go",
+        "implementation",
+        "diff"
+      ],
+      "verify_commands": [
+        "gofmt -l .",
+        "go vet ./...",
+        "go test ./...",
+        "go build ./..."
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "backend-go-code-review",
+      "category": "backend",
+      "language": "go",
+      "process": "code-review",
+      "path": "skills/backend/go/code-review/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-03",
+        "PP-05",
+        "PP-06",
+        "PP-11",
+        "PP-14"
+      ],
+      "maxims": [
+        "M-02",
+        "M-08",
+        "M-20",
+        "M-22"
+      ],
+      "sources": [
+        "S01",
+        "S02",
+        "S07",
+        "S08",
+        "S14",
+        "S19",
+        "S20",
+        "S21",
+        "S25",
+        "S27",
+        "S28"
+      ],
+      "tags": [
+        "backend",
+        "server",
+        "data-integrity",
+        "concurrency",
+        "api",
+        "go",
+        "review",
+        "verification"
+      ],
+      "verify_commands": [
+        "gofmt -l .",
+        "go vet ./...",
+        "go test ./...",
+        "go build ./..."
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "backend-go-testing",
+      "category": "backend",
+      "language": "go",
+      "process": "testing",
+      "path": "skills/backend/go/testing/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-04",
+        "PP-09",
+        "PP-10",
+        "PP-12"
+      ],
+      "maxims": [
+        "M-06",
+        "M-07",
+        "M-08",
+        "M-01"
+      ],
+      "sources": [
+        "S01",
+        "S02",
+        "S04",
+        "S05",
+        "S08",
+        "S09",
+        "S11",
+        "S15",
+        "S16",
+        "S19",
+        "S20",
+        "S21",
+        "S24"
+      ],
+      "tags": [
+        "backend",
+        "server",
+        "data-integrity",
+        "concurrency",
+        "api",
+        "go",
+        "testing",
+        "contract-test"
+      ],
+      "verify_commands": [
+        "gofmt -l .",
+        "go vet ./...",
+        "go test ./...",
+        "go build ./..."
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "backend-go-debugging",
+      "category": "backend",
+      "language": "go",
+      "process": "debugging",
+      "path": "skills/backend/go/debugging/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-12",
+        "PP-05",
+        "PP-13",
+        "PP-16"
+      ],
+      "maxims": [
+        "M-03",
+        "M-20",
+        "M-22",
+        "M-12"
+      ],
+      "sources": [
+        "S01",
+        "S02",
+        "S07",
+        "S08",
+        "S10",
+        "S11",
+        "S12",
+        "S19",
+        "S24",
+        "S26",
+        "S28"
+      ],
+      "tags": [
+        "backend",
+        "server",
+        "data-integrity",
+        "concurrency",
+        "api",
+        "go",
+        "debugging",
+        "root-cause"
+      ],
+      "verify_commands": [
+        "gofmt -l .",
+        "go vet ./...",
+        "go test ./...",
+        "go build ./..."
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "backend-go-refactoring",
+      "category": "backend",
+      "language": "go",
+      "process": "refactoring",
+      "path": "skills/backend/go/refactoring/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-03",
+        "PP-13",
+        "PP-16",
+        "PP-11"
+      ],
+      "maxims": [
+        "M-02",
+        "M-13",
+        "M-14",
+        "M-21"
+      ],
+      "sources": [
+        "S07",
+        "S12",
+        "S13",
+        "S14",
+        "S20",
+        "S24",
+        "S25",
+        "S26"
+      ],
+      "tags": [
+        "backend",
+        "server",
+        "data-integrity",
+        "concurrency",
+        "api",
+        "go",
+        "refactoring",
+        "behavior-preserving"
+      ],
+      "verify_commands": [
+        "gofmt -l .",
+        "go vet ./...",
+        "go test ./...",
+        "go build ./..."
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "backend-go-security",
+      "category": "backend",
+      "language": "go",
+      "process": "security",
+      "path": "skills/backend/go/security/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-01",
+        "PP-06",
+        "PP-07",
+        "PP-08",
+        "PP-11",
+        "PP-16"
+      ],
+      "maxims": [
+        "M-01",
+        "M-04",
+        "M-05",
+        "M-09",
+        "M-10",
+        "M-11"
+      ],
+      "sources": [
+        "S04",
+        "S05",
+        "S06",
+        "S08",
+        "S12",
+        "S14",
+        "S17",
+        "S20",
+        "S21",
+        "S22",
+        "S23",
+        "S24",
+        "S27"
+      ],
+      "tags": [
+        "backend",
+        "server",
+        "data-integrity",
+        "concurrency",
+        "api",
+        "go",
+        "security",
+        "supply-chain"
+      ],
+      "verify_commands": [
+        "gofmt -l .",
+        "go vet ./...",
+        "go test ./...",
+        "go build ./..."
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "backend-go-delivery-ops",
+      "category": "backend",
+      "language": "go",
+      "process": "delivery-ops",
+      "path": "skills/backend/go/delivery-ops/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-09",
+        "PP-13",
+        "PP-14",
+        "PP-06",
+        "PP-10"
+      ],
+      "maxims": [
+        "M-05",
+        "M-15",
+        "M-16",
+        "M-17",
+        "M-01"
+      ],
+      "sources": [
+        "S04",
+        "S05",
+        "S07",
+        "S08",
+        "S20",
+        "S21",
+        "S24",
+        "S26",
+        "S27",
+        "S28"
+      ],
+      "tags": [
+        "backend",
+        "server",
+        "data-integrity",
+        "concurrency",
+        "api",
+        "go",
+        "ci-cd",
+        "observability",
+        "provenance"
+      ],
+      "verify_commands": [
+        "gofmt -l .",
+        "go vet ./...",
+        "go test ./...",
+        "go build ./..."
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "backend-python-requirements-analysis",
+      "category": "backend",
+      "language": "python",
+      "process": "requirements-analysis",
+      "path": "skills/backend/python/requirements-analysis/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-02",
+        "PP-14",
+        "PP-16",
+        "PP-15"
+      ],
+      "maxims": [
+        "M-19",
+        "M-20",
+        "M-12"
+      ],
+      "sources": [
+        "S02",
+        "S03",
+        "S07",
+        "S10",
+        "S12",
+        "S15",
+        "S17",
+        "S19",
+        "S24",
+        "S28"
+      ],
+      "tags": [
+        "backend",
+        "server",
+        "data-integrity",
+        "concurrency",
+        "api",
+        "python",
+        "requirements",
+        "specification"
+      ],
+      "verify_commands": [
+        "python -m compileall -q .",
+        "ruff check .",
+        "mypy --strict src",
+        "pytest -q"
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "backend-python-architecture-design",
+      "category": "backend",
+      "language": "python",
+      "process": "architecture-design",
+      "path": "skills/backend/python/architecture-design/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-02",
+        "PP-03",
+        "PP-09",
+        "PP-15"
+      ],
+      "maxims": [
+        "M-19",
+        "M-21",
+        "M-14"
+      ],
+      "sources": [
+        "S03",
+        "S05",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S17",
+        "S20",
+        "S21",
+        "S25"
+      ],
+      "tags": [
+        "backend",
+        "server",
+        "data-integrity",
+        "concurrency",
+        "api",
+        "python",
+        "architecture",
+        "adr"
+      ],
+      "verify_commands": [
+        "python -m compileall -q .",
+        "ruff check .",
+        "mypy --strict src",
+        "pytest -q"
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "backend-python-implementation",
+      "category": "backend",
+      "language": "python",
+      "process": "implementation",
+      "path": "skills/backend/python/implementation/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-01",
+        "PP-03",
+        "PP-11",
+        "PP-13",
+        "PP-16"
+      ],
+      "maxims": [
+        "M-01",
+        "M-03",
+        "M-04",
+        "M-13",
+        "M-17"
+      ],
+      "sources": [
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S08",
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S20",
+        "S24",
+        "S25",
+        "S26"
+      ],
+      "tags": [
+        "backend",
+        "server",
+        "data-integrity",
+        "concurrency",
+        "api",
+        "python",
+        "implementation",
+        "diff"
+      ],
+      "verify_commands": [
+        "python -m compileall -q .",
+        "ruff check .",
+        "mypy --strict src",
+        "pytest -q"
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "backend-python-code-review",
+      "category": "backend",
+      "language": "python",
+      "process": "code-review",
+      "path": "skills/backend/python/code-review/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-03",
+        "PP-05",
+        "PP-06",
+        "PP-11",
+        "PP-14"
+      ],
+      "maxims": [
+        "M-02",
+        "M-08",
+        "M-20",
+        "M-22"
+      ],
+      "sources": [
+        "S01",
+        "S02",
+        "S07",
+        "S08",
+        "S14",
+        "S19",
+        "S20",
+        "S21",
+        "S25",
+        "S27",
+        "S28"
+      ],
+      "tags": [
+        "backend",
+        "server",
+        "data-integrity",
+        "concurrency",
+        "api",
+        "python",
+        "review",
+        "verification"
+      ],
+      "verify_commands": [
+        "python -m compileall -q .",
+        "ruff check .",
+        "mypy --strict src",
+        "pytest -q"
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "backend-python-testing",
+      "category": "backend",
+      "language": "python",
+      "process": "testing",
+      "path": "skills/backend/python/testing/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-04",
+        "PP-09",
+        "PP-10",
+        "PP-12"
+      ],
+      "maxims": [
+        "M-06",
+        "M-07",
+        "M-08",
+        "M-01"
+      ],
+      "sources": [
+        "S01",
+        "S02",
+        "S04",
+        "S05",
+        "S08",
+        "S09",
+        "S11",
+        "S15",
+        "S16",
+        "S19",
+        "S20",
+        "S21",
+        "S24"
+      ],
+      "tags": [
+        "backend",
+        "server",
+        "data-integrity",
+        "concurrency",
+        "api",
+        "python",
+        "testing",
+        "contract-test"
+      ],
+      "verify_commands": [
+        "python -m compileall -q .",
+        "ruff check .",
+        "mypy --strict src",
+        "pytest -q"
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "backend-python-debugging",
+      "category": "backend",
+      "language": "python",
+      "process": "debugging",
+      "path": "skills/backend/python/debugging/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-12",
+        "PP-05",
+        "PP-13",
+        "PP-16"
+      ],
+      "maxims": [
+        "M-03",
+        "M-20",
+        "M-22",
+        "M-12"
+      ],
+      "sources": [
+        "S01",
+        "S02",
+        "S07",
+        "S08",
+        "S10",
+        "S11",
+        "S12",
+        "S19",
+        "S24",
+        "S26",
+        "S28"
+      ],
+      "tags": [
+        "backend",
+        "server",
+        "data-integrity",
+        "concurrency",
+        "api",
+        "python",
+        "debugging",
+        "root-cause"
+      ],
+      "verify_commands": [
+        "python -m compileall -q .",
+        "ruff check .",
+        "mypy --strict src",
+        "pytest -q"
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "backend-python-refactoring",
+      "category": "backend",
+      "language": "python",
+      "process": "refactoring",
+      "path": "skills/backend/python/refactoring/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-03",
+        "PP-13",
+        "PP-16",
+        "PP-11"
+      ],
+      "maxims": [
+        "M-02",
+        "M-13",
+        "M-14",
+        "M-21"
+      ],
+      "sources": [
+        "S07",
+        "S12",
+        "S13",
+        "S14",
+        "S20",
+        "S24",
+        "S25",
+        "S26"
+      ],
+      "tags": [
+        "backend",
+        "server",
+        "data-integrity",
+        "concurrency",
+        "api",
+        "python",
+        "refactoring",
+        "behavior-preserving"
+      ],
+      "verify_commands": [
+        "python -m compileall -q .",
+        "ruff check .",
+        "mypy --strict src",
+        "pytest -q"
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "backend-python-security",
+      "category": "backend",
+      "language": "python",
+      "process": "security",
+      "path": "skills/backend/python/security/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-01",
+        "PP-06",
+        "PP-07",
+        "PP-08",
+        "PP-11",
+        "PP-16"
+      ],
+      "maxims": [
+        "M-01",
+        "M-04",
+        "M-05",
+        "M-09",
+        "M-10",
+        "M-11"
+      ],
+      "sources": [
+        "S04",
+        "S05",
+        "S06",
+        "S08",
+        "S12",
+        "S14",
+        "S17",
+        "S20",
+        "S21",
+        "S22",
+        "S23",
+        "S24",
+        "S27"
+      ],
+      "tags": [
+        "backend",
+        "server",
+        "data-integrity",
+        "concurrency",
+        "api",
+        "python",
+        "security",
+        "supply-chain"
+      ],
+      "verify_commands": [
+        "python -m compileall -q .",
+        "ruff check .",
+        "mypy --strict src",
+        "pytest -q"
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "backend-python-delivery-ops",
+      "category": "backend",
+      "language": "python",
+      "process": "delivery-ops",
+      "path": "skills/backend/python/delivery-ops/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-09",
+        "PP-13",
+        "PP-14",
+        "PP-06",
+        "PP-10"
+      ],
+      "maxims": [
+        "M-05",
+        "M-15",
+        "M-16",
+        "M-17",
+        "M-01"
+      ],
+      "sources": [
+        "S04",
+        "S05",
+        "S07",
+        "S08",
+        "S20",
+        "S21",
+        "S24",
+        "S26",
+        "S27",
+        "S28"
+      ],
+      "tags": [
+        "backend",
+        "server",
+        "data-integrity",
+        "concurrency",
+        "api",
+        "python",
+        "ci-cd",
+        "observability",
+        "provenance"
+      ],
+      "verify_commands": [
+        "python -m compileall -q .",
+        "ruff check .",
+        "mypy --strict src",
+        "pytest -q"
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "backend-rust-requirements-analysis",
+      "category": "backend",
+      "language": "rust",
+      "process": "requirements-analysis",
+      "path": "skills/backend/rust/requirements-analysis/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-02",
+        "PP-14",
+        "PP-16",
+        "PP-15"
+      ],
+      "maxims": [
+        "M-19",
+        "M-20",
+        "M-12"
+      ],
+      "sources": [
+        "S02",
+        "S03",
+        "S07",
+        "S10",
+        "S12",
+        "S15",
+        "S17",
+        "S19",
+        "S24",
+        "S28"
+      ],
+      "tags": [
+        "backend",
+        "server",
+        "data-integrity",
+        "concurrency",
+        "api",
+        "rust",
+        "requirements",
+        "specification"
+      ],
+      "verify_commands": [
+        "cargo fmt --check",
+        "cargo clippy -- -D warnings",
+        "cargo test",
+        "cargo build --locked"
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "backend-rust-architecture-design",
+      "category": "backend",
+      "language": "rust",
+      "process": "architecture-design",
+      "path": "skills/backend/rust/architecture-design/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-02",
+        "PP-03",
+        "PP-09",
+        "PP-15"
+      ],
+      "maxims": [
+        "M-19",
+        "M-21",
+        "M-14"
+      ],
+      "sources": [
+        "S03",
+        "S05",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S17",
+        "S20",
+        "S21",
+        "S25"
+      ],
+      "tags": [
+        "backend",
+        "server",
+        "data-integrity",
+        "concurrency",
+        "api",
+        "rust",
+        "architecture",
+        "adr"
+      ],
+      "verify_commands": [
+        "cargo fmt --check",
+        "cargo clippy -- -D warnings",
+        "cargo test",
+        "cargo build --locked"
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "backend-rust-implementation",
+      "category": "backend",
+      "language": "rust",
+      "process": "implementation",
+      "path": "skills/backend/rust/implementation/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-01",
+        "PP-03",
+        "PP-11",
+        "PP-13",
+        "PP-16"
+      ],
+      "maxims": [
+        "M-01",
+        "M-03",
+        "M-04",
+        "M-13",
+        "M-17"
+      ],
+      "sources": [
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S08",
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S20",
+        "S24",
+        "S25",
+        "S26"
+      ],
+      "tags": [
+        "backend",
+        "server",
+        "data-integrity",
+        "concurrency",
+        "api",
+        "rust",
+        "implementation",
+        "diff"
+      ],
+      "verify_commands": [
+        "cargo fmt --check",
+        "cargo clippy -- -D warnings",
+        "cargo test",
+        "cargo build --locked"
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "backend-rust-code-review",
+      "category": "backend",
+      "language": "rust",
+      "process": "code-review",
+      "path": "skills/backend/rust/code-review/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-03",
+        "PP-05",
+        "PP-06",
+        "PP-11",
+        "PP-14"
+      ],
+      "maxims": [
+        "M-02",
+        "M-08",
+        "M-20",
+        "M-22"
+      ],
+      "sources": [
+        "S01",
+        "S02",
+        "S07",
+        "S08",
+        "S14",
+        "S19",
+        "S20",
+        "S21",
+        "S25",
+        "S27",
+        "S28"
+      ],
+      "tags": [
+        "backend",
+        "server",
+        "data-integrity",
+        "concurrency",
+        "api",
+        "rust",
+        "review",
+        "verification"
+      ],
+      "verify_commands": [
+        "cargo fmt --check",
+        "cargo clippy -- -D warnings",
+        "cargo test",
+        "cargo build --locked"
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "backend-rust-testing",
+      "category": "backend",
+      "language": "rust",
+      "process": "testing",
+      "path": "skills/backend/rust/testing/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-04",
+        "PP-09",
+        "PP-10",
+        "PP-12"
+      ],
+      "maxims": [
+        "M-06",
+        "M-07",
+        "M-08",
+        "M-01"
+      ],
+      "sources": [
+        "S01",
+        "S02",
+        "S04",
+        "S05",
+        "S08",
+        "S09",
+        "S11",
+        "S15",
+        "S16",
+        "S19",
+        "S20",
+        "S21",
+        "S24"
+      ],
+      "tags": [
+        "backend",
+        "server",
+        "data-integrity",
+        "concurrency",
+        "api",
+        "rust",
+        "testing",
+        "contract-test"
+      ],
+      "verify_commands": [
+        "cargo fmt --check",
+        "cargo clippy -- -D warnings",
+        "cargo test",
+        "cargo build --locked"
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "backend-rust-debugging",
+      "category": "backend",
+      "language": "rust",
+      "process": "debugging",
+      "path": "skills/backend/rust/debugging/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-12",
+        "PP-05",
+        "PP-13",
+        "PP-16"
+      ],
+      "maxims": [
+        "M-03",
+        "M-20",
+        "M-22",
+        "M-12"
+      ],
+      "sources": [
+        "S01",
+        "S02",
+        "S07",
+        "S08",
+        "S10",
+        "S11",
+        "S12",
+        "S19",
+        "S24",
+        "S26",
+        "S28"
+      ],
+      "tags": [
+        "backend",
+        "server",
+        "data-integrity",
+        "concurrency",
+        "api",
+        "rust",
+        "debugging",
+        "root-cause"
+      ],
+      "verify_commands": [
+        "cargo fmt --check",
+        "cargo clippy -- -D warnings",
+        "cargo test",
+        "cargo build --locked"
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "backend-rust-refactoring",
+      "category": "backend",
+      "language": "rust",
+      "process": "refactoring",
+      "path": "skills/backend/rust/refactoring/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-03",
+        "PP-13",
+        "PP-16",
+        "PP-11"
+      ],
+      "maxims": [
+        "M-02",
+        "M-13",
+        "M-14",
+        "M-21"
+      ],
+      "sources": [
+        "S07",
+        "S12",
+        "S13",
+        "S14",
+        "S20",
+        "S24",
+        "S25",
+        "S26"
+      ],
+      "tags": [
+        "backend",
+        "server",
+        "data-integrity",
+        "concurrency",
+        "api",
+        "rust",
+        "refactoring",
+        "behavior-preserving"
+      ],
+      "verify_commands": [
+        "cargo fmt --check",
+        "cargo clippy -- -D warnings",
+        "cargo test",
+        "cargo build --locked"
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "backend-rust-security",
+      "category": "backend",
+      "language": "rust",
+      "process": "security",
+      "path": "skills/backend/rust/security/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-01",
+        "PP-06",
+        "PP-07",
+        "PP-08",
+        "PP-11",
+        "PP-16"
+      ],
+      "maxims": [
+        "M-01",
+        "M-04",
+        "M-05",
+        "M-09",
+        "M-10",
+        "M-11"
+      ],
+      "sources": [
+        "S04",
+        "S05",
+        "S06",
+        "S08",
+        "S12",
+        "S14",
+        "S17",
+        "S20",
+        "S21",
+        "S22",
+        "S23",
+        "S24",
+        "S27"
+      ],
+      "tags": [
+        "backend",
+        "server",
+        "data-integrity",
+        "concurrency",
+        "api",
+        "rust",
+        "security",
+        "supply-chain"
+      ],
+      "verify_commands": [
+        "cargo fmt --check",
+        "cargo clippy -- -D warnings",
+        "cargo test",
+        "cargo build --locked"
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "backend-rust-delivery-ops",
+      "category": "backend",
+      "language": "rust",
+      "process": "delivery-ops",
+      "path": "skills/backend/rust/delivery-ops/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-09",
+        "PP-13",
+        "PP-14",
+        "PP-06",
+        "PP-10"
+      ],
+      "maxims": [
+        "M-05",
+        "M-15",
+        "M-16",
+        "M-17",
+        "M-01"
+      ],
+      "sources": [
+        "S04",
+        "S05",
+        "S07",
+        "S08",
+        "S20",
+        "S21",
+        "S24",
+        "S26",
+        "S27",
+        "S28"
+      ],
+      "tags": [
+        "backend",
+        "server",
+        "data-integrity",
+        "concurrency",
+        "api",
+        "rust",
+        "ci-cd",
+        "observability",
+        "provenance"
+      ],
+      "verify_commands": [
+        "cargo fmt --check",
+        "cargo clippy -- -D warnings",
+        "cargo test",
+        "cargo build --locked"
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "backend-csharp-requirements-analysis",
+      "category": "backend",
+      "language": "csharp",
+      "process": "requirements-analysis",
+      "path": "skills/backend/csharp/requirements-analysis/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-02",
+        "PP-14",
+        "PP-16",
+        "PP-15"
+      ],
+      "maxims": [
+        "M-19",
+        "M-20",
+        "M-12"
+      ],
+      "sources": [
+        "S02",
+        "S03",
+        "S07",
+        "S10",
+        "S12",
+        "S15",
+        "S17",
+        "S19",
+        "S24",
+        "S28"
+      ],
+      "tags": [
+        "backend",
+        "server",
+        "data-integrity",
+        "concurrency",
+        "api",
+        "csharp",
+        "requirements",
+        "specification"
+      ],
+      "verify_commands": [
+        "dotnet format --verify-no-changes",
+        "dotnet build --no-restore",
+        "dotnet test --no-build",
+        "dotnet list package --vulnerable"
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "backend-csharp-architecture-design",
+      "category": "backend",
+      "language": "csharp",
+      "process": "architecture-design",
+      "path": "skills/backend/csharp/architecture-design/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-02",
+        "PP-03",
+        "PP-09",
+        "PP-15"
+      ],
+      "maxims": [
+        "M-19",
+        "M-21",
+        "M-14"
+      ],
+      "sources": [
+        "S03",
+        "S05",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S17",
+        "S20",
+        "S21",
+        "S25"
+      ],
+      "tags": [
+        "backend",
+        "server",
+        "data-integrity",
+        "concurrency",
+        "api",
+        "csharp",
+        "architecture",
+        "adr"
+      ],
+      "verify_commands": [
+        "dotnet format --verify-no-changes",
+        "dotnet build --no-restore",
+        "dotnet test --no-build",
+        "dotnet list package --vulnerable"
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "backend-csharp-implementation",
+      "category": "backend",
+      "language": "csharp",
+      "process": "implementation",
+      "path": "skills/backend/csharp/implementation/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-01",
+        "PP-03",
+        "PP-11",
+        "PP-13",
+        "PP-16"
+      ],
+      "maxims": [
+        "M-01",
+        "M-03",
+        "M-04",
+        "M-13",
+        "M-17"
+      ],
+      "sources": [
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S08",
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S20",
+        "S24",
+        "S25",
+        "S26"
+      ],
+      "tags": [
+        "backend",
+        "server",
+        "data-integrity",
+        "concurrency",
+        "api",
+        "csharp",
+        "implementation",
+        "diff"
+      ],
+      "verify_commands": [
+        "dotnet format --verify-no-changes",
+        "dotnet build --no-restore",
+        "dotnet test --no-build",
+        "dotnet list package --vulnerable"
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "backend-csharp-code-review",
+      "category": "backend",
+      "language": "csharp",
+      "process": "code-review",
+      "path": "skills/backend/csharp/code-review/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-03",
+        "PP-05",
+        "PP-06",
+        "PP-11",
+        "PP-14"
+      ],
+      "maxims": [
+        "M-02",
+        "M-08",
+        "M-20",
+        "M-22"
+      ],
+      "sources": [
+        "S01",
+        "S02",
+        "S07",
+        "S08",
+        "S14",
+        "S19",
+        "S20",
+        "S21",
+        "S25",
+        "S27",
+        "S28"
+      ],
+      "tags": [
+        "backend",
+        "server",
+        "data-integrity",
+        "concurrency",
+        "api",
+        "csharp",
+        "review",
+        "verification"
+      ],
+      "verify_commands": [
+        "dotnet format --verify-no-changes",
+        "dotnet build --no-restore",
+        "dotnet test --no-build",
+        "dotnet list package --vulnerable"
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "backend-csharp-testing",
+      "category": "backend",
+      "language": "csharp",
+      "process": "testing",
+      "path": "skills/backend/csharp/testing/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-04",
+        "PP-09",
+        "PP-10",
+        "PP-12"
+      ],
+      "maxims": [
+        "M-06",
+        "M-07",
+        "M-08",
+        "M-01"
+      ],
+      "sources": [
+        "S01",
+        "S02",
+        "S04",
+        "S05",
+        "S08",
+        "S09",
+        "S11",
+        "S15",
+        "S16",
+        "S19",
+        "S20",
+        "S21",
+        "S24"
+      ],
+      "tags": [
+        "backend",
+        "server",
+        "data-integrity",
+        "concurrency",
+        "api",
+        "csharp",
+        "testing",
+        "contract-test"
+      ],
+      "verify_commands": [
+        "dotnet format --verify-no-changes",
+        "dotnet build --no-restore",
+        "dotnet test --no-build",
+        "dotnet list package --vulnerable"
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "backend-csharp-debugging",
+      "category": "backend",
+      "language": "csharp",
+      "process": "debugging",
+      "path": "skills/backend/csharp/debugging/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-12",
+        "PP-05",
+        "PP-13",
+        "PP-16"
+      ],
+      "maxims": [
+        "M-03",
+        "M-20",
+        "M-22",
+        "M-12"
+      ],
+      "sources": [
+        "S01",
+        "S02",
+        "S07",
+        "S08",
+        "S10",
+        "S11",
+        "S12",
+        "S19",
+        "S24",
+        "S26",
+        "S28"
+      ],
+      "tags": [
+        "backend",
+        "server",
+        "data-integrity",
+        "concurrency",
+        "api",
+        "csharp",
+        "debugging",
+        "root-cause"
+      ],
+      "verify_commands": [
+        "dotnet format --verify-no-changes",
+        "dotnet build --no-restore",
+        "dotnet test --no-build",
+        "dotnet list package --vulnerable"
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "backend-csharp-refactoring",
+      "category": "backend",
+      "language": "csharp",
+      "process": "refactoring",
+      "path": "skills/backend/csharp/refactoring/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-03",
+        "PP-13",
+        "PP-16",
+        "PP-11"
+      ],
+      "maxims": [
+        "M-02",
+        "M-13",
+        "M-14",
+        "M-21"
+      ],
+      "sources": [
+        "S07",
+        "S12",
+        "S13",
+        "S14",
+        "S20",
+        "S24",
+        "S25",
+        "S26"
+      ],
+      "tags": [
+        "backend",
+        "server",
+        "data-integrity",
+        "concurrency",
+        "api",
+        "csharp",
+        "refactoring",
+        "behavior-preserving"
+      ],
+      "verify_commands": [
+        "dotnet format --verify-no-changes",
+        "dotnet build --no-restore",
+        "dotnet test --no-build",
+        "dotnet list package --vulnerable"
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "backend-csharp-security",
+      "category": "backend",
+      "language": "csharp",
+      "process": "security",
+      "path": "skills/backend/csharp/security/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-01",
+        "PP-06",
+        "PP-07",
+        "PP-08",
+        "PP-11",
+        "PP-16"
+      ],
+      "maxims": [
+        "M-01",
+        "M-04",
+        "M-05",
+        "M-09",
+        "M-10",
+        "M-11"
+      ],
+      "sources": [
+        "S04",
+        "S05",
+        "S06",
+        "S08",
+        "S12",
+        "S14",
+        "S17",
+        "S20",
+        "S21",
+        "S22",
+        "S23",
+        "S24",
+        "S27"
+      ],
+      "tags": [
+        "backend",
+        "server",
+        "data-integrity",
+        "concurrency",
+        "api",
+        "csharp",
+        "security",
+        "supply-chain"
+      ],
+      "verify_commands": [
+        "dotnet format --verify-no-changes",
+        "dotnet build --no-restore",
+        "dotnet test --no-build",
+        "dotnet list package --vulnerable"
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "backend-csharp-delivery-ops",
+      "category": "backend",
+      "language": "csharp",
+      "process": "delivery-ops",
+      "path": "skills/backend/csharp/delivery-ops/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-09",
+        "PP-13",
+        "PP-14",
+        "PP-06",
+        "PP-10"
+      ],
+      "maxims": [
+        "M-05",
+        "M-15",
+        "M-16",
+        "M-17",
+        "M-01"
+      ],
+      "sources": [
+        "S04",
+        "S05",
+        "S07",
+        "S08",
+        "S20",
+        "S21",
+        "S24",
+        "S26",
+        "S27",
+        "S28"
+      ],
+      "tags": [
+        "backend",
+        "server",
+        "data-integrity",
+        "concurrency",
+        "api",
+        "csharp",
+        "ci-cd",
+        "observability",
+        "provenance"
+      ],
+      "verify_commands": [
+        "dotnet format --verify-no-changes",
+        "dotnet build --no-restore",
+        "dotnet test --no-build",
+        "dotnet list package --vulnerable"
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "fullstack-typescript-requirements-analysis",
+      "category": "fullstack",
+      "language": "typescript",
+      "process": "requirements-analysis",
+      "path": "skills/fullstack/typescript/requirements-analysis/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-02",
+        "PP-14",
+        "PP-16",
+        "PP-15"
+      ],
+      "maxims": [
+        "M-19",
+        "M-20",
+        "M-12"
+      ],
+      "sources": [
+        "S02",
+        "S03",
+        "S07",
+        "S10",
+        "S12",
+        "S15",
+        "S17",
+        "S19",
+        "S24",
+        "S28"
+      ],
+      "tags": [
+        "fullstack",
+        "end-to-end",
+        "contract",
+        "schema",
+        "integration",
+        "typescript",
+        "requirements",
+        "specification"
+      ],
+      "verify_commands": [
+        "tsc --noEmit",
+        "eslint .",
+        "vitest run",
+        "npm ci"
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "fullstack-typescript-architecture-design",
+      "category": "fullstack",
+      "language": "typescript",
+      "process": "architecture-design",
+      "path": "skills/fullstack/typescript/architecture-design/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-02",
+        "PP-03",
+        "PP-09",
+        "PP-15"
+      ],
+      "maxims": [
+        "M-19",
+        "M-21",
+        "M-14"
+      ],
+      "sources": [
+        "S03",
+        "S05",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S17",
+        "S20",
+        "S21",
+        "S25"
+      ],
+      "tags": [
+        "fullstack",
+        "end-to-end",
+        "contract",
+        "schema",
+        "integration",
+        "typescript",
+        "architecture",
+        "adr"
+      ],
+      "verify_commands": [
+        "tsc --noEmit",
+        "eslint .",
+        "vitest run",
+        "npm ci"
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "fullstack-typescript-implementation",
+      "category": "fullstack",
+      "language": "typescript",
+      "process": "implementation",
+      "path": "skills/fullstack/typescript/implementation/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-01",
+        "PP-03",
+        "PP-11",
+        "PP-13",
+        "PP-16"
+      ],
+      "maxims": [
+        "M-01",
+        "M-03",
+        "M-04",
+        "M-13",
+        "M-17"
+      ],
+      "sources": [
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S08",
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S20",
+        "S24",
+        "S25",
+        "S26"
+      ],
+      "tags": [
+        "fullstack",
+        "end-to-end",
+        "contract",
+        "schema",
+        "integration",
+        "typescript",
+        "implementation",
+        "diff"
+      ],
+      "verify_commands": [
+        "tsc --noEmit",
+        "eslint .",
+        "vitest run",
+        "npm ci"
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "fullstack-typescript-code-review",
+      "category": "fullstack",
+      "language": "typescript",
+      "process": "code-review",
+      "path": "skills/fullstack/typescript/code-review/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-03",
+        "PP-05",
+        "PP-06",
+        "PP-11",
+        "PP-14"
+      ],
+      "maxims": [
+        "M-02",
+        "M-08",
+        "M-20",
+        "M-22"
+      ],
+      "sources": [
+        "S01",
+        "S02",
+        "S07",
+        "S08",
+        "S14",
+        "S19",
+        "S20",
+        "S21",
+        "S25",
+        "S27",
+        "S28"
+      ],
+      "tags": [
+        "fullstack",
+        "end-to-end",
+        "contract",
+        "schema",
+        "integration",
+        "typescript",
+        "review",
+        "verification"
+      ],
+      "verify_commands": [
+        "tsc --noEmit",
+        "eslint .",
+        "vitest run",
+        "npm ci"
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "fullstack-typescript-testing",
+      "category": "fullstack",
+      "language": "typescript",
+      "process": "testing",
+      "path": "skills/fullstack/typescript/testing/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-04",
+        "PP-09",
+        "PP-10",
+        "PP-12"
+      ],
+      "maxims": [
+        "M-06",
+        "M-07",
+        "M-08",
+        "M-01"
+      ],
+      "sources": [
+        "S01",
+        "S02",
+        "S04",
+        "S05",
+        "S08",
+        "S09",
+        "S11",
+        "S15",
+        "S16",
+        "S19",
+        "S20",
+        "S21",
+        "S24"
+      ],
+      "tags": [
+        "fullstack",
+        "end-to-end",
+        "contract",
+        "schema",
+        "integration",
+        "typescript",
+        "testing",
+        "contract-test"
+      ],
+      "verify_commands": [
+        "tsc --noEmit",
+        "eslint .",
+        "vitest run",
+        "npm ci"
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "fullstack-typescript-debugging",
+      "category": "fullstack",
+      "language": "typescript",
+      "process": "debugging",
+      "path": "skills/fullstack/typescript/debugging/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-12",
+        "PP-05",
+        "PP-13",
+        "PP-16"
+      ],
+      "maxims": [
+        "M-03",
+        "M-20",
+        "M-22",
+        "M-12"
+      ],
+      "sources": [
+        "S01",
+        "S02",
+        "S07",
+        "S08",
+        "S10",
+        "S11",
+        "S12",
+        "S19",
+        "S24",
+        "S26",
+        "S28"
+      ],
+      "tags": [
+        "fullstack",
+        "end-to-end",
+        "contract",
+        "schema",
+        "integration",
+        "typescript",
+        "debugging",
+        "root-cause"
+      ],
+      "verify_commands": [
+        "tsc --noEmit",
+        "eslint .",
+        "vitest run",
+        "npm ci"
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "fullstack-typescript-refactoring",
+      "category": "fullstack",
+      "language": "typescript",
+      "process": "refactoring",
+      "path": "skills/fullstack/typescript/refactoring/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-03",
+        "PP-13",
+        "PP-16",
+        "PP-11"
+      ],
+      "maxims": [
+        "M-02",
+        "M-13",
+        "M-14",
+        "M-21"
+      ],
+      "sources": [
+        "S07",
+        "S12",
+        "S13",
+        "S14",
+        "S20",
+        "S24",
+        "S25",
+        "S26"
+      ],
+      "tags": [
+        "fullstack",
+        "end-to-end",
+        "contract",
+        "schema",
+        "integration",
+        "typescript",
+        "refactoring",
+        "behavior-preserving"
+      ],
+      "verify_commands": [
+        "tsc --noEmit",
+        "eslint .",
+        "vitest run",
+        "npm ci"
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "fullstack-typescript-security",
+      "category": "fullstack",
+      "language": "typescript",
+      "process": "security",
+      "path": "skills/fullstack/typescript/security/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-01",
+        "PP-06",
+        "PP-07",
+        "PP-08",
+        "PP-11",
+        "PP-16"
+      ],
+      "maxims": [
+        "M-01",
+        "M-04",
+        "M-05",
+        "M-09",
+        "M-10",
+        "M-11"
+      ],
+      "sources": [
+        "S04",
+        "S05",
+        "S06",
+        "S08",
+        "S12",
+        "S14",
+        "S17",
+        "S20",
+        "S21",
+        "S22",
+        "S23",
+        "S24",
+        "S27"
+      ],
+      "tags": [
+        "fullstack",
+        "end-to-end",
+        "contract",
+        "schema",
+        "integration",
+        "typescript",
+        "security",
+        "supply-chain"
+      ],
+      "verify_commands": [
+        "tsc --noEmit",
+        "eslint .",
+        "vitest run",
+        "npm ci"
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "fullstack-typescript-delivery-ops",
+      "category": "fullstack",
+      "language": "typescript",
+      "process": "delivery-ops",
+      "path": "skills/fullstack/typescript/delivery-ops/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-09",
+        "PP-13",
+        "PP-14",
+        "PP-06",
+        "PP-10"
+      ],
+      "maxims": [
+        "M-05",
+        "M-15",
+        "M-16",
+        "M-17",
+        "M-01"
+      ],
+      "sources": [
+        "S04",
+        "S05",
+        "S07",
+        "S08",
+        "S20",
+        "S21",
+        "S24",
+        "S26",
+        "S27",
+        "S28"
+      ],
+      "tags": [
+        "fullstack",
+        "end-to-end",
+        "contract",
+        "schema",
+        "integration",
+        "typescript",
+        "ci-cd",
+        "observability",
+        "provenance"
+      ],
+      "verify_commands": [
+        "tsc --noEmit",
+        "eslint .",
+        "vitest run",
+        "npm ci"
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "fullstack-python-requirements-analysis",
+      "category": "fullstack",
+      "language": "python",
+      "process": "requirements-analysis",
+      "path": "skills/fullstack/python/requirements-analysis/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-02",
+        "PP-14",
+        "PP-16",
+        "PP-15"
+      ],
+      "maxims": [
+        "M-19",
+        "M-20",
+        "M-12"
+      ],
+      "sources": [
+        "S02",
+        "S03",
+        "S07",
+        "S10",
+        "S12",
+        "S15",
+        "S17",
+        "S19",
+        "S24",
+        "S28"
+      ],
+      "tags": [
+        "fullstack",
+        "end-to-end",
+        "contract",
+        "schema",
+        "integration",
+        "python",
+        "requirements",
+        "specification"
+      ],
+      "verify_commands": [
+        "python -m compileall -q .",
+        "ruff check .",
+        "mypy --strict src",
+        "pytest -q"
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "fullstack-python-architecture-design",
+      "category": "fullstack",
+      "language": "python",
+      "process": "architecture-design",
+      "path": "skills/fullstack/python/architecture-design/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-02",
+        "PP-03",
+        "PP-09",
+        "PP-15"
+      ],
+      "maxims": [
+        "M-19",
+        "M-21",
+        "M-14"
+      ],
+      "sources": [
+        "S03",
+        "S05",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S17",
+        "S20",
+        "S21",
+        "S25"
+      ],
+      "tags": [
+        "fullstack",
+        "end-to-end",
+        "contract",
+        "schema",
+        "integration",
+        "python",
+        "architecture",
+        "adr"
+      ],
+      "verify_commands": [
+        "python -m compileall -q .",
+        "ruff check .",
+        "mypy --strict src",
+        "pytest -q"
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "fullstack-python-implementation",
+      "category": "fullstack",
+      "language": "python",
+      "process": "implementation",
+      "path": "skills/fullstack/python/implementation/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-01",
+        "PP-03",
+        "PP-11",
+        "PP-13",
+        "PP-16"
+      ],
+      "maxims": [
+        "M-01",
+        "M-03",
+        "M-04",
+        "M-13",
+        "M-17"
+      ],
+      "sources": [
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S08",
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S20",
+        "S24",
+        "S25",
+        "S26"
+      ],
+      "tags": [
+        "fullstack",
+        "end-to-end",
+        "contract",
+        "schema",
+        "integration",
+        "python",
+        "implementation",
+        "diff"
+      ],
+      "verify_commands": [
+        "python -m compileall -q .",
+        "ruff check .",
+        "mypy --strict src",
+        "pytest -q"
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "fullstack-python-code-review",
+      "category": "fullstack",
+      "language": "python",
+      "process": "code-review",
+      "path": "skills/fullstack/python/code-review/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-03",
+        "PP-05",
+        "PP-06",
+        "PP-11",
+        "PP-14"
+      ],
+      "maxims": [
+        "M-02",
+        "M-08",
+        "M-20",
+        "M-22"
+      ],
+      "sources": [
+        "S01",
+        "S02",
+        "S07",
+        "S08",
+        "S14",
+        "S19",
+        "S20",
+        "S21",
+        "S25",
+        "S27",
+        "S28"
+      ],
+      "tags": [
+        "fullstack",
+        "end-to-end",
+        "contract",
+        "schema",
+        "integration",
+        "python",
+        "review",
+        "verification"
+      ],
+      "verify_commands": [
+        "python -m compileall -q .",
+        "ruff check .",
+        "mypy --strict src",
+        "pytest -q"
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "fullstack-python-testing",
+      "category": "fullstack",
+      "language": "python",
+      "process": "testing",
+      "path": "skills/fullstack/python/testing/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-04",
+        "PP-09",
+        "PP-10",
+        "PP-12"
+      ],
+      "maxims": [
+        "M-06",
+        "M-07",
+        "M-08",
+        "M-01"
+      ],
+      "sources": [
+        "S01",
+        "S02",
+        "S04",
+        "S05",
+        "S08",
+        "S09",
+        "S11",
+        "S15",
+        "S16",
+        "S19",
+        "S20",
+        "S21",
+        "S24"
+      ],
+      "tags": [
+        "fullstack",
+        "end-to-end",
+        "contract",
+        "schema",
+        "integration",
+        "python",
+        "testing",
+        "contract-test"
+      ],
+      "verify_commands": [
+        "python -m compileall -q .",
+        "ruff check .",
+        "mypy --strict src",
+        "pytest -q"
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "fullstack-python-debugging",
+      "category": "fullstack",
+      "language": "python",
+      "process": "debugging",
+      "path": "skills/fullstack/python/debugging/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-12",
+        "PP-05",
+        "PP-13",
+        "PP-16"
+      ],
+      "maxims": [
+        "M-03",
+        "M-20",
+        "M-22",
+        "M-12"
+      ],
+      "sources": [
+        "S01",
+        "S02",
+        "S07",
+        "S08",
+        "S10",
+        "S11",
+        "S12",
+        "S19",
+        "S24",
+        "S26",
+        "S28"
+      ],
+      "tags": [
+        "fullstack",
+        "end-to-end",
+        "contract",
+        "schema",
+        "integration",
+        "python",
+        "debugging",
+        "root-cause"
+      ],
+      "verify_commands": [
+        "python -m compileall -q .",
+        "ruff check .",
+        "mypy --strict src",
+        "pytest -q"
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "fullstack-python-refactoring",
+      "category": "fullstack",
+      "language": "python",
+      "process": "refactoring",
+      "path": "skills/fullstack/python/refactoring/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-03",
+        "PP-13",
+        "PP-16",
+        "PP-11"
+      ],
+      "maxims": [
+        "M-02",
+        "M-13",
+        "M-14",
+        "M-21"
+      ],
+      "sources": [
+        "S07",
+        "S12",
+        "S13",
+        "S14",
+        "S20",
+        "S24",
+        "S25",
+        "S26"
+      ],
+      "tags": [
+        "fullstack",
+        "end-to-end",
+        "contract",
+        "schema",
+        "integration",
+        "python",
+        "refactoring",
+        "behavior-preserving"
+      ],
+      "verify_commands": [
+        "python -m compileall -q .",
+        "ruff check .",
+        "mypy --strict src",
+        "pytest -q"
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "fullstack-python-security",
+      "category": "fullstack",
+      "language": "python",
+      "process": "security",
+      "path": "skills/fullstack/python/security/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-01",
+        "PP-06",
+        "PP-07",
+        "PP-08",
+        "PP-11",
+        "PP-16"
+      ],
+      "maxims": [
+        "M-01",
+        "M-04",
+        "M-05",
+        "M-09",
+        "M-10",
+        "M-11"
+      ],
+      "sources": [
+        "S04",
+        "S05",
+        "S06",
+        "S08",
+        "S12",
+        "S14",
+        "S17",
+        "S20",
+        "S21",
+        "S22",
+        "S23",
+        "S24",
+        "S27"
+      ],
+      "tags": [
+        "fullstack",
+        "end-to-end",
+        "contract",
+        "schema",
+        "integration",
+        "python",
+        "security",
+        "supply-chain"
+      ],
+      "verify_commands": [
+        "python -m compileall -q .",
+        "ruff check .",
+        "mypy --strict src",
+        "pytest -q"
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "fullstack-python-delivery-ops",
+      "category": "fullstack",
+      "language": "python",
+      "process": "delivery-ops",
+      "path": "skills/fullstack/python/delivery-ops/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-09",
+        "PP-13",
+        "PP-14",
+        "PP-06",
+        "PP-10"
+      ],
+      "maxims": [
+        "M-05",
+        "M-15",
+        "M-16",
+        "M-17",
+        "M-01"
+      ],
+      "sources": [
+        "S04",
+        "S05",
+        "S07",
+        "S08",
+        "S20",
+        "S21",
+        "S24",
+        "S26",
+        "S27",
+        "S28"
+      ],
+      "tags": [
+        "fullstack",
+        "end-to-end",
+        "contract",
+        "schema",
+        "integration",
+        "python",
+        "ci-cd",
+        "observability",
+        "provenance"
+      ],
+      "verify_commands": [
+        "python -m compileall -q .",
+        "ruff check .",
+        "mypy --strict src",
+        "pytest -q"
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "fullstack-java-requirements-analysis",
+      "category": "fullstack",
+      "language": "java",
+      "process": "requirements-analysis",
+      "path": "skills/fullstack/java/requirements-analysis/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-02",
+        "PP-14",
+        "PP-16",
+        "PP-15"
+      ],
+      "maxims": [
+        "M-19",
+        "M-20",
+        "M-12"
+      ],
+      "sources": [
+        "S02",
+        "S03",
+        "S07",
+        "S10",
+        "S12",
+        "S15",
+        "S17",
+        "S19",
+        "S24",
+        "S28"
+      ],
+      "tags": [
+        "fullstack",
+        "end-to-end",
+        "contract",
+        "schema",
+        "integration",
+        "java",
+        "requirements",
+        "specification"
+      ],
+      "verify_commands": [
+        "mvn -q -DskipTests compile",
+        "mvn -q test",
+        "mvn -q dependency:tree",
+        "./gradlew test --offline"
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "fullstack-java-architecture-design",
+      "category": "fullstack",
+      "language": "java",
+      "process": "architecture-design",
+      "path": "skills/fullstack/java/architecture-design/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-02",
+        "PP-03",
+        "PP-09",
+        "PP-15"
+      ],
+      "maxims": [
+        "M-19",
+        "M-21",
+        "M-14"
+      ],
+      "sources": [
+        "S03",
+        "S05",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S17",
+        "S20",
+        "S21",
+        "S25"
+      ],
+      "tags": [
+        "fullstack",
+        "end-to-end",
+        "contract",
+        "schema",
+        "integration",
+        "java",
+        "architecture",
+        "adr"
+      ],
+      "verify_commands": [
+        "mvn -q -DskipTests compile",
+        "mvn -q test",
+        "mvn -q dependency:tree",
+        "./gradlew test --offline"
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "fullstack-java-implementation",
+      "category": "fullstack",
+      "language": "java",
+      "process": "implementation",
+      "path": "skills/fullstack/java/implementation/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-01",
+        "PP-03",
+        "PP-11",
+        "PP-13",
+        "PP-16"
+      ],
+      "maxims": [
+        "M-01",
+        "M-03",
+        "M-04",
+        "M-13",
+        "M-17"
+      ],
+      "sources": [
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S08",
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S20",
+        "S24",
+        "S25",
+        "S26"
+      ],
+      "tags": [
+        "fullstack",
+        "end-to-end",
+        "contract",
+        "schema",
+        "integration",
+        "java",
+        "implementation",
+        "diff"
+      ],
+      "verify_commands": [
+        "mvn -q -DskipTests compile",
+        "mvn -q test",
+        "mvn -q dependency:tree",
+        "./gradlew test --offline"
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "fullstack-java-code-review",
+      "category": "fullstack",
+      "language": "java",
+      "process": "code-review",
+      "path": "skills/fullstack/java/code-review/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-03",
+        "PP-05",
+        "PP-06",
+        "PP-11",
+        "PP-14"
+      ],
+      "maxims": [
+        "M-02",
+        "M-08",
+        "M-20",
+        "M-22"
+      ],
+      "sources": [
+        "S01",
+        "S02",
+        "S07",
+        "S08",
+        "S14",
+        "S19",
+        "S20",
+        "S21",
+        "S25",
+        "S27",
+        "S28"
+      ],
+      "tags": [
+        "fullstack",
+        "end-to-end",
+        "contract",
+        "schema",
+        "integration",
+        "java",
+        "review",
+        "verification"
+      ],
+      "verify_commands": [
+        "mvn -q -DskipTests compile",
+        "mvn -q test",
+        "mvn -q dependency:tree",
+        "./gradlew test --offline"
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "fullstack-java-testing",
+      "category": "fullstack",
+      "language": "java",
+      "process": "testing",
+      "path": "skills/fullstack/java/testing/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-04",
+        "PP-09",
+        "PP-10",
+        "PP-12"
+      ],
+      "maxims": [
+        "M-06",
+        "M-07",
+        "M-08",
+        "M-01"
+      ],
+      "sources": [
+        "S01",
+        "S02",
+        "S04",
+        "S05",
+        "S08",
+        "S09",
+        "S11",
+        "S15",
+        "S16",
+        "S19",
+        "S20",
+        "S21",
+        "S24"
+      ],
+      "tags": [
+        "fullstack",
+        "end-to-end",
+        "contract",
+        "schema",
+        "integration",
+        "java",
+        "testing",
+        "contract-test"
+      ],
+      "verify_commands": [
+        "mvn -q -DskipTests compile",
+        "mvn -q test",
+        "mvn -q dependency:tree",
+        "./gradlew test --offline"
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "fullstack-java-debugging",
+      "category": "fullstack",
+      "language": "java",
+      "process": "debugging",
+      "path": "skills/fullstack/java/debugging/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-12",
+        "PP-05",
+        "PP-13",
+        "PP-16"
+      ],
+      "maxims": [
+        "M-03",
+        "M-20",
+        "M-22",
+        "M-12"
+      ],
+      "sources": [
+        "S01",
+        "S02",
+        "S07",
+        "S08",
+        "S10",
+        "S11",
+        "S12",
+        "S19",
+        "S24",
+        "S26",
+        "S28"
+      ],
+      "tags": [
+        "fullstack",
+        "end-to-end",
+        "contract",
+        "schema",
+        "integration",
+        "java",
+        "debugging",
+        "root-cause"
+      ],
+      "verify_commands": [
+        "mvn -q -DskipTests compile",
+        "mvn -q test",
+        "mvn -q dependency:tree",
+        "./gradlew test --offline"
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "fullstack-java-refactoring",
+      "category": "fullstack",
+      "language": "java",
+      "process": "refactoring",
+      "path": "skills/fullstack/java/refactoring/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-03",
+        "PP-13",
+        "PP-16",
+        "PP-11"
+      ],
+      "maxims": [
+        "M-02",
+        "M-13",
+        "M-14",
+        "M-21"
+      ],
+      "sources": [
+        "S07",
+        "S12",
+        "S13",
+        "S14",
+        "S20",
+        "S24",
+        "S25",
+        "S26"
+      ],
+      "tags": [
+        "fullstack",
+        "end-to-end",
+        "contract",
+        "schema",
+        "integration",
+        "java",
+        "refactoring",
+        "behavior-preserving"
+      ],
+      "verify_commands": [
+        "mvn -q -DskipTests compile",
+        "mvn -q test",
+        "mvn -q dependency:tree",
+        "./gradlew test --offline"
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "fullstack-java-security",
+      "category": "fullstack",
+      "language": "java",
+      "process": "security",
+      "path": "skills/fullstack/java/security/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-01",
+        "PP-06",
+        "PP-07",
+        "PP-08",
+        "PP-11",
+        "PP-16"
+      ],
+      "maxims": [
+        "M-01",
+        "M-04",
+        "M-05",
+        "M-09",
+        "M-10",
+        "M-11"
+      ],
+      "sources": [
+        "S04",
+        "S05",
+        "S06",
+        "S08",
+        "S12",
+        "S14",
+        "S17",
+        "S20",
+        "S21",
+        "S22",
+        "S23",
+        "S24",
+        "S27"
+      ],
+      "tags": [
+        "fullstack",
+        "end-to-end",
+        "contract",
+        "schema",
+        "integration",
+        "java",
+        "security",
+        "supply-chain"
+      ],
+      "verify_commands": [
+        "mvn -q -DskipTests compile",
+        "mvn -q test",
+        "mvn -q dependency:tree",
+        "./gradlew test --offline"
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    },
+    {
+      "id": "fullstack-java-delivery-ops",
+      "category": "fullstack",
+      "language": "java",
+      "process": "delivery-ops",
+      "path": "skills/fullstack/java/delivery-ops/",
+      "files": [
+        "SKILL.en.md",
+        "SKILL.zh.md"
+      ],
+      "locale": [
+        "en",
+        "zh"
+      ],
+      "pain_points": [
+        "PP-09",
+        "PP-13",
+        "PP-14",
+        "PP-06",
+        "PP-10"
+      ],
+      "maxims": [
+        "M-05",
+        "M-15",
+        "M-16",
+        "M-17",
+        "M-01"
+      ],
+      "sources": [
+        "S04",
+        "S05",
+        "S07",
+        "S08",
+        "S20",
+        "S21",
+        "S24",
+        "S26",
+        "S27",
+        "S28"
+      ],
+      "tags": [
+        "fullstack",
+        "end-to-end",
+        "contract",
+        "schema",
+        "integration",
+        "java",
+        "ci-cd",
+        "observability",
+        "provenance"
+      ],
+      "verify_commands": [
+        "mvn -q -DskipTests compile",
+        "mvn -q test",
+        "mvn -q dependency:tree",
+        "./gradlew test --offline"
+      ],
+      "safety_level": "bounded",
+      "human_gate": "required"
+    }
+  ]
+}

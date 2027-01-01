@@ -1,0 +1,6 @@
+# WorkBuddy assistant workspace state (local-only, not part of the published package)
+.workbuddy/
+
+# Python bytecode cache
+__pycache__/
+*.pyc

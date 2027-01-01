@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="StrataForge icon: three bounded engineering layers with a forge spark">
+  <title>StrataForge</title>
+  <desc>Three stacked strata (frontend, backend, fullstack) inside a bounded shield, with a central forge spark: layered, safety-bounded AI-assisted engineering.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1220"/>
+      <stop offset="1" stop-color="#16233B"/>
+    </linearGradient>
+    <linearGradient id="l1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#60A5FA"/><stop offset="1" stop-color="#3B82F6"/>
+    </linearGradient>
+    <linearGradient id="l2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2DD4BF"/><stop offset="1" stop-color="#0D9488"/>
+    </linearGradient>
+    <linearGradient id="l3" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FBBF24"/><stop offset="1" stop-color="#EA9A0B"/>
+    </linearGradient>
+    <radialGradient id="spark" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFFFFF"/><stop offset="0.55" stop-color="#BAE6FD"/><stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- bounded canvas -->
+  <rect x="4" y="4" width="248" height="248" rx="52" fill="url(#bg)"/>
+  <rect x="10" y="10" width="236" height="236" rx="46" fill="none" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="2"/>
+
+  <!-- safety boundary: hexagon outline -->
+  <path d="M128 26 L214 76 L214 180 L128 230 L42 180 L42 76 Z"
+        fill="none" stroke="#7DD3FC" stroke-opacity="0.34" stroke-width="2"
+        stroke-dasharray="7 7" stroke-linejoin="round"/>
+
+  <!-- stratum 1: frontend -->
+  <path d="M128 62 L192 98 L128 134 L64 98 Z" fill="url(#l1)"/>
+  <path d="M64 98 L128 134 L128 148 L64 112 Z" fill="#2563EB"/>
+  <path d="M192 98 L128 134 L128 148 L192 112 Z" fill="#1D4ED8"/>
+
+  <!-- stratum 2: backend -->
+  <path d="M128 108 L192 144 L128 180 L64 144 Z" fill="url(#l2)" fill-opacity="0.97"/>
+  <path d="M64 144 L128 180 L128 194 L64 158 Z" fill="#0F766E"/>
+  <path d="M192 144 L128 180 L128 194 L192 158 Z" fill="#115E59"/>
+
+  <!-- stratum 3: fullstack -->
+  <path d="M128 154 L192 190 L128 226 L64 190 Z" fill="url(#l3)" fill-opacity="0.95"/>
+  <path d="M64 190 L128 226 L128 234 L64 198 Z" fill="#B45309"/>
+  <path d="M192 190 L128 226 L128 234 L192 198 Z" fill="#92400E"/>
+
+  <!-- forge spark: verification point at the intersection of all layers -->
+  <circle cx="128" cy="128" r="30" fill="url(#spark)" fill-opacity="0.55"/>
+  <path d="M128 110 L134 124 L148 128 L134 132 L128 146 L122 132 L108 128 L122 124 Z" fill="#F8FAFC"/>
+  <circle cx="128" cy="128" r="3.4" fill="#0EA5E9"/>
+
+  <!-- corner marks: deterministic gates -->
+  <g fill="#7DD3FC" fill-opacity="0.75">
+    <rect x="34" y="118" width="5" height="20" rx="2.5"/>
+    <rect x="217" y="118" width="5" height="20" rx="2.5"/>
+  </g>
+</svg>

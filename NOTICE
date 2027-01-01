@@ -1,0 +1,17 @@
+StrataForge
+Copyright 2027 StrataForge Contributors
+
+This product includes software documentation developed by the StrataForge
+contributors and is licensed under the Apache License, Version 2.0.
+You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+Reference materials cited in docs/DESIGN_SOURCES.md and in each Skill's
+"References" section belong to their respective authors and organizations.
+They are cited for attribution and engineering context only; no third-party
+source code or proprietary content is redistributed in this package.
+
+All example commands in this project are read-only verification commands.
+No credentials, tokens, personal data, destructive operations or privileged
+actions are included in any deliverable.
